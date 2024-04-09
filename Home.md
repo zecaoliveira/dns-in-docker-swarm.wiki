@@ -4,7 +4,7 @@
 
 ## Resumo:
 
-### Este projeto demonstra minha experiência prática em DevOps, com ênfase em:
+### Este projeto demonstra a prática da cultura DevOps, com ênfase em:
 
 - Redes e Segurança em Docker: Implementação de redes seguras e confiáveis para containers Docker, utilizando técnicas como redes overlay, firewalls e políticas de acesso.
 - Volumes e Segurança: Configuração de volumes persistentes e seguros para containers Docker, garantindo a integridade e a disponibilidade dos dados.
