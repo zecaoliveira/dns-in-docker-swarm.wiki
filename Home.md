@@ -12,6 +12,10 @@
 
 ### Aplicações:
 
+- Hypervisor: Proxmox
+- Servidor de rede: PfSense
+- Orquestrador de containers: Docker Swarm
+- Infraestrutura como Código: Terraform / Ansible
 - Servidores DNS: Pi-Hole / Unbound
 - Balanceamento de carga (Load Balancer): NGINX / Traefik
 - Proxy reverso: NGINX / Traefik
