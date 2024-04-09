@@ -36,7 +36,7 @@ Para garantir o máximo de desempenho e segurança da sua solução, considere c
 
 ### Contribuições para o desenvolvimento do seu perfil profissional através dos laboratórios usando a cultura DevOps:
 
-Vocẽ está autorizado a usar este material em parte, ou todo, desde que faça a gentileza de dar os créditos as empresa, projetos e principalmente aos profissionais que colaboraram para que pessoas como eu e você chegasse até aqui.
+Vocẽ está autorizado a usar este material em parte, ou todo, desde que faça a gentileza de dar os créditos as empresas, projetos e principalmente aos profissionais aqui referenciados que colaboraram para que pessoas como eu e você chegasse nos desenvolvessemos profissionalmente.
 
 Use este conteúdo para:
 
