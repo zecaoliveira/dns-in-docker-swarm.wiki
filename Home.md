@@ -1,6 +1,6 @@
 # DNS em Docker Swarm: soluções de rede, segurança e alta disponibilidade usando Infraestrutura como Código (IaC)
 
-### Desenvolvido por: José Oliveira (https://www.linkedin.com/in/joliveirajr/)
+> Desenvolvido por: José Oliveira (https://www.linkedin.com/in/joliveirajr/)
 
 ## Resumo:
 
