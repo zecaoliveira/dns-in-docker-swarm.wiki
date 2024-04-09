@@ -36,8 +36,13 @@ Para garantir o máximo de desempenho e segurança da sua solução, considere c
 
 ### Contribuições para o desenvolvimento do seu perfil profissional através dos laboratórios usando a cultura DevOps:
 
+Vocẽ está autorizado a usar este material em parte, ou todo, desde que faça a gentileza de dar os créditos as empresa, projetos e principalmente aos profissionais que colaboraram para que pessoas como eu e você chegasse até aqui.
+
+Use este conteúdo para:
+
+- Desenvolver boas práticas na implementação de projetos pensando em como desenvolver uma solução para as necessidades das pessoas que transmita segurança, transparência. confiabilidade, deferência e qualidade.
 - Demonstrar expertise em tecnologias essenciais para o mercado de DevOps, como Docker, Swarm e redes containerizadas.
-- Evidencia habilidades práticas na implementação de soluções de rede segura e escalável.
+- Evidenciar as suas habilidades práticas na implementação de soluções de rede segura e escalável.
 - Aponta proatividade na busca por aprimoramento contínuo através do suporte especializado.
   
 ### Comece agora:
